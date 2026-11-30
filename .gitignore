@@ -1,0 +1,8 @@
+@"
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/processed/
+data/raw/Dataset/
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
