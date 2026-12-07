@@ -1,0 +1,25 @@
+activity,naziv
+adl1,Sporo hodanje
+adl2,Brzo hodanje
+adl3,Trčanje
+adl4,Skakanje
+adl5,Sporo penjanje stepenicama
+adl6,Sporo silaženje stepenicama
+adl7,Penjanje stepenicama
+adl8,Silaženje stepenicama
+adl9,Sporo sjedanje
+adl10,Brzo sjedanje
+adl11,Skoro sjedanje pa ustajanje
+adl12,Mahanje rukama
+adl13,Ležanje na krevetu
+adl14,Sporo ustajanje iz ležanja
+adl15,Ustajanje iz ležanja
+adl16,Okret s boka na leđa
+fall1,Pad naprijed na koljena
+fall2,Pad udesno
+fall3,Pad ulijevo
+fall4,Pad naprijed
+fall5,Pad s kreveta (iz sjedenja)
+fall6,Pad naprijed na ruke
+fall7,Pad unatrag iz sjedenja
+fall8,Pad uz hvatanje
