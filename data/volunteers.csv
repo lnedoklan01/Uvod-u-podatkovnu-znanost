@@ -1,0 +1,42 @@
+user,gender,height_cm,weight_kg,age,base_hr,health_condition
+1,M,167.64,65,25,114,Sinus Tachycardia
+2,M,193.04,98,41,82,"High Blood Pressure, Overweight"
+3,F,152.4,62.5,46,79,Healthy
+4,F,157.48,50,23,110,Multiple allergies
+5,F,170.18,62,20,97,Healthy
+6,M,165.1,100,24,84,Obese
+7,M,162.56,62,24,65,Healthy
+8,M,172.72,74.5,24,78,Healthy
+9,M,165.1,80,26,70,Overweight
+10,F,157.48,68,38,87,Healthy
+11,F,165.1,81,37,98,"Thyroid, Overweight"
+12,M,170.18,63.5,21,60,Healthy
+13,M,170.18,65,25,85,Healthy
+14,M,154.94,80,21,100,Obese
+15,F,157.48,80,25,105,Obese
+16,F,157.48,55,24,110,Healthy
+17,F,162.56,74,25,103,Healthy
+18,F,162.56,70,23,86,Healthy
+19,F,157.48,79,21,104,Obese
+20,F,160.02,56,20,76,Hypochondria and extreme anxiety
+21,F,157.48,66,37,90,Healthy
+22,M,182.88,60,20,93,Healthy
+23,M,175.26,55,21,60,Healthy
+24,M,172.72,65.5,20,84,Healthy
+25,M,170.18,63.5,21,90,Healthy
+26,M,167.64,61,20,73,Healthy
+27,M,167.64,53,21,55,Low Blood pressure
+28,M,167.64,56,22,71,Healthy
+29,M,167.64,74,21,77,Healthy
+30,M,165.1,75,42,80,Arthritis
+31,M,162.56,50,44,80,Healthy
+32,F,157.48,61,20,85,Healthy
+33,F,157.48,50,22,109,Sinusitis
+34,M,180.34,68,38,93,Genetic Diabetes
+35,M,162.56,60,25,75,Healthy
+36,M,167.64,78,26,82,Healthy
+37,M,180.34,78,47,90,Diabetes and High Pressure
+38,M,165.1,71,41,75,High Blood pressure
+39,M,152.4,60,37,70,Healthy
+40,M,157.48,62,37,62,Healthy
+41,M,182.88,120,29,95,"High blood pressure, Obese"
