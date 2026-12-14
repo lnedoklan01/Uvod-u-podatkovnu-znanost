@@ -1,0 +1,6 @@
+﻿Poredak,n_estimators,min_samples_leaf,max_features,max_depth,class_weight,Prosječni AP
+Najbolja,300,1,0.5,15,None,0.96391
+2.,300,2,0.5,15,None,0.96294
+3.,500,2,sqrt,10,balanced,0.96208
+4.,500,1,0.5,None,balanced,0.96167
+5.,200,1,0.8,5,None,0.96103
