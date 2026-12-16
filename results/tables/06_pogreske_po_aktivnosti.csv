@@ -1,0 +1,25 @@
+activity,snimki,label,pogreške,udio,naziv
+adl1,41,0,1,0.024390243902439025,Sporo hodanje
+adl10,41,0,12,0.2926829268292683,Brzo sjedanje
+adl11,41,0,2,0.04878048780487805,Skoro sjedanje pa ustajanje
+adl12,41,0,0,0.0,Mahanje rukama
+adl13,41,0,8,0.1951219512195122,Ležanje na krevetu
+adl14,41,0,2,0.04878048780487805,Sporo ustajanje iz ležanja
+adl15,41,0,7,0.17073170731707318,Ustajanje iz ležanja
+adl16,41,0,8,0.1951219512195122,Okret s boka na leđa
+adl2,41,0,1,0.024390243902439025,Brzo hodanje
+adl3,41,0,1,0.024390243902439025,Trčanje
+adl4,41,0,0,0.0,Skakanje
+adl5,41,0,8,0.1951219512195122,Sporo penjanje stepenicama
+adl6,41,0,3,0.07317073170731707,Sporo silaženje stepenicama
+adl7,41,0,2,0.04878048780487805,Penjanje stepenicama
+adl8,41,0,0,0.0,Silaženje stepenicama
+adl9,41,0,5,0.12195121951219512,Sporo sjedanje
+fall1,41,1,2,0.04878048780487805,Pad naprijed na koljena
+fall2,41,1,5,0.12195121951219512,Pad udesno
+fall3,41,1,1,0.024390243902439025,Pad ulijevo
+fall4,40,1,1,0.025,Pad naprijed
+fall5,41,1,2,0.04878048780487805,Pad s kreveta (iz sjedenja)
+fall6,41,1,1,0.024390243902439025,Pad naprijed na ruke
+fall7,41,1,4,0.0975609756097561,Pad unatrag iz sjedenja
+fall8,40,1,1,0.025,Pad uz hvatanje
