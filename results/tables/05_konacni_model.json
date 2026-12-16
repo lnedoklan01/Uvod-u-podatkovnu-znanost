@@ -1,0 +1,14 @@
+{
+  "model": "XGBoost",
+  "parametri": {
+    "subsample": 0.85,
+    "scale_pos_weight": 2,
+    "n_estimators": 300,
+    "min_child_weight": 1,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.7
+  },
+  "prag": 0.1489371359348297,
+  "ciljani_recall": 0.95
+}
