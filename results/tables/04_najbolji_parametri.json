@@ -1,0 +1,22 @@
+{
+  "Logisti\u010dka regresija": {
+    "C": 1.0,
+    "class_weight": null
+  },
+  "Random Forest": {
+    "n_estimators": 300,
+    "min_samples_leaf": 2,
+    "max_features": 0.5,
+    "max_depth": 15,
+    "class_weight": null
+  },
+  "XGBoost": {
+    "subsample": 0.85,
+    "scale_pos_weight": 2,
+    "n_estimators": 300,
+    "min_child_weight": 1,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.7
+  }
+}
